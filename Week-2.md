@@ -3,7 +3,7 @@
 in week 2 hebben we wat meer informatie gekregen van de opdrachtgever, Chantal. Zij heeft ons een dataset gegeven waarmee we aan de slag zouden kunnen gaan, uit deze dataset zouden wij data moeten halen waarmee wij ons dashboard (eerste idee) zouden gaan vullen met data.
 
 
-## Data omvormen naar JSON data
+## Dataset omvormen naar JSON data
 De dataset was enorm, met meer dan 300.000 regels in Excel was het een behoorlijke klus om dit bruikbaar te krijgen (ook gezien mijn laptop hem niet aankon). Uiteindelijk (in week 3/4) hebben we besloten om een subset te gebruiken van de hele dataset, omdat we hiermee wel konden werken. Een object van deze subset ziet er zo uit:
 
 
@@ -28,4 +28,4 @@ De dataset was enorm, met meer dan 300.000 regels in Excel was het een behoorlij
     },
 ```
 Voor nu hebben we 'location' aangepast, 'month' toegevoegd zodat we deze niet uit de date hoefden te halen.
-Hiermee kunnen we beginnen met het ontwikkelen van de eerste filters.
+Hiermee konden we beginnen met het ontwikkelen van de eerste filters.
