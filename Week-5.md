@@ -137,3 +137,5 @@ export function createLineChart(data) {
 }
 
 ```
+<img width="1187" alt="Screenshot 2024-01-24 at 10 24 50" src="https://github.com/Mennovlaming/insectenfilter/assets/24406793/134cd0df-7621-4546-ab0b-22b06897e2e9">
+
